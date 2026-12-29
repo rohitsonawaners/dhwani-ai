@@ -5,12 +5,12 @@ export const EMOTION_CONFIG = Object.freeze({
     color: '#fbbf24',
   },
   playful: {
-    image: '/avatars/playful.jpg',
+    image: '/avatars/happy.jpg',
     label: 'Playful & Fun',
     color: '#ec4899',
   },
   surprised: {
-    image: '/avatars/surprised.jpg',
+    image: '/avatars/happy.jpg',
     label: 'Surprised & Lively',
     color: '#38bdf8',
   },
@@ -20,17 +20,17 @@ export const EMOTION_CONFIG = Object.freeze({
     color: '#38bdf8',
   },
   caring: {
-    image: '/avatars/caring.jpg',
+    image: '/avatars/calm.jpg',
     label: 'Warm & Caring',
     color: '#34d399',
   },
   sad: {
-    image: '/avatars/sad.jpg',
+    image: '/avatars/calm.jpg',
     label: 'Empathetic & Gentle',
     color: '#818cf8',
   },
   thinking: {
-    image: '/avatars/thinking.jpg',
+    image: '/avatars/neutral.jpg',
     label: 'Thinking...',
     color: '#a78bfa',
   },

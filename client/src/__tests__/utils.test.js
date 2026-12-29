@@ -6,14 +6,14 @@ import { writeStorage } from '../utils/storage.js';
 import { GROQ_CONSOLE_URL, GROQ_SETUP_STEPS } from '../utils/onboardingSteps.js';
 
 describe('Client Migrated Utilities', () => {
-  it('maps all 8 emotions to unique portrait images and falls back gracefully to neutral', () => {
+  it('maps all 8 emotions to modest portrait images and falls back gracefully to neutral', () => {
     expect(Object.keys(EMOTION_CONFIG)).toHaveLength(8);
     expect(getEmotionMeta('happy').image).toBe('/avatars/happy.jpg');
-    expect(getEmotionMeta('playful').image).toBe('/avatars/playful.jpg');
-    expect(getEmotionMeta('surprised').image).toBe('/avatars/surprised.jpg');
-    expect(getEmotionMeta('thinking').image).toBe('/avatars/thinking.jpg');
-    expect(getEmotionMeta('caring').image).toBe('/avatars/caring.jpg');
-    expect(getEmotionMeta('sad').image).toBe('/avatars/sad.jpg');
+    expect(getEmotionMeta('playful').image).toBe('/avatars/happy.jpg');
+    expect(getEmotionMeta('surprised').image).toBe('/avatars/happy.jpg');
+    expect(getEmotionMeta('thinking').image).toBe('/avatars/neutral.jpg');
+    expect(getEmotionMeta('caring').image).toBe('/avatars/calm.jpg');
+    expect(getEmotionMeta('sad').image).toBe('/avatars/calm.jpg');
     expect(getEmotionMeta('calm').image).toBe('/avatars/calm.jpg');
     expect(getEmotionMeta('neutral').image).toBe('/avatars/neutral.jpg');
     expect(getEmotionMeta('unknown-mood').key).toBe('neutral');
