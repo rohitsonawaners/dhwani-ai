@@ -1387,7 +1387,7 @@ a:focus-visible {
 .companion-portrait-img {
   border-radius: 50%;
   object-fit: cover;
-  object-position: 50% 4%;
+  object-position: center center;
   display: block;
   flex-shrink: 0;
 }
@@ -1408,7 +1408,7 @@ a:focus-visible {
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  object-position: 50% 4%;
+  object-position: center center;
   animation: breathe 4s ease-in-out infinite;
 }
 .orb-wrap .character-image-box img.speaking {
