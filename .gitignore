@@ -1,0 +1,52 @@
+﻿# ==========================================
+# SECURITY: NEVER SHARE OR COMMIT API KEYS!
+# ==========================================
+.env
+.env.*
+!.env.example
+*.env
+*.env.local
+Dhwani.AI-Backend/.env
+server/.env
+client/.env
+
+# Legacy Backup (local snapshot only)
+_legacy_backup/
+
+# Node.js & Build Outputs
+node_modules/
+client/node_modules/
+server/node_modules/
+dist/
+client/dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Testing Outputs
+playwright-report/
+test-results/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python Cache & Bytecode (legacy)
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+env/
+venv/
+
+# Editors & Operating System Files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

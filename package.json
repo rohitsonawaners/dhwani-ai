@@ -1,0 +1,22 @@
+{
+  "name": "dhwani-ai",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Dhwani AI — Public BYOK AI Companion powered by React, Vite, Node.js, Express, and Groq API (no database).",
+  "type": "module",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "test:server": "npm test --prefix server",
+    "test:client": "npm test --prefix client",
+    "test:e2e": "npm run test:e2e --prefix client"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

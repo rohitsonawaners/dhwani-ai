@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: dhwani-ai-backend
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "true"
+      - key: GROQ_API_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: RATE_LIMIT_WINDOW_MS
+        value: "60000"
+      - key: RATE_LIMIT_MAX
+        value: "60"
+      - key: JSON_BODY_LIMIT
+        value: 100kb
+      - key: CLIENT_ORIGIN
+        sync: false
