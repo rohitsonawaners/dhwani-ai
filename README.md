@@ -23,7 +23,7 @@
 - **3-Step Onboarding** — Get a key → Paste it → Connect (with a direct link to Groq Console).
 - **Multilingual Companion** — Mirrors **English**, **Hindi (Devanagari)**, and **Hinglish** naturally with consistent feminine Hindi/Hinglish grammar (*"Main sun rahi hoon, sunaiye!"*).
 - **Real-Time SSE Streaming & Stop Generation** — Responses stream live token-by-token and can be aborted cleanly at any time.
-- **8-Emotion Companion System** — `happy`, `playful`, `surprised`, `thinking`, `caring`, `sad`, `calm`, and `neutral` moods with animated aura, 5-bar equalizer, and matching modest Dhwani portraits (`neutral.jpg`, `happy.jpg`, `calm.jpg`).
+- **8-Emotion Companion System** — `happy`, `playful`, `surprised`, `thinking`, `caring`, `sad`, `calm`, and `neutral` moods with animated aura, 5-bar equalizer, and matching modest `1024×1024` Dhwani portraits (`thinking` currently uses `neutral.jpg`).
 - **Voice Output (TTS) & Voice Input (STT)** — Language-aware speech synthesis, tap-to-speak microphone input, opt-in **Hands-Free Mode** (`Auto`), and barge-in interruption.
 - **Distress & Self-Harm Support** — Responds compassionately with real crisis helplines (India Tele-MANAS `14416` / `1-800-891-4416`, Vandrevala Foundation `9999 666 555`, international `https://findahelpline.com/`, and emergency `112`).
 - **Safe Markdown & Code Blocks** — Renders GFM tables, lists, and code blocks with per-block **Copy Code** buttons via `react-markdown` (`skipHtml`, strict URL scheme allowlist — no raw HTML execution).
